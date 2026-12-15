@@ -16,10 +16,10 @@
 	"hasDependency": false,
 	"hasOwnDeamon": false,
 	"maxDependancyInstallTime": 0,
-	"changelog": "https://doc.jeedom.com/#language#/plugins/communication/netatmo/changelog",
-	"documentation": "https://doc.jeedom.com/#language#/plugins/communication/netatmo/",
-	"changelog_beta": "https://doc.jeedom.com/#language#/plugins/communication/netatmo/beta/changelog",
-	"documentation_beta": "https://doc.jeedom.com/#language#/plugins/communication/netatmo/beta",
+	"changelog": "https://doc.jeedom.com/plugins/communication/netatmo/#language#/changelog",
+	"documentation": "https://doc.jeedom.com/plugins/communication/netatmo/#language#/",
+	"changelog_beta": "https://doc.jeedom.com/plugins/communication/netatmo/beta/#language#/changelog",
+	"documentation_beta": "https://doc.jeedom.com/plugins/communication/netatmo/beta/#language#/",
 	"link": {
 		"forum": "Lien vers le forum",
 		"video": "Lien vers une video"
